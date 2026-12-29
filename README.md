@@ -1,3 +1,5 @@
+Last updated: 2026-12-05
+
 # مكتبة py_sr25519_bindings للغة APL
 
 مكتبة sr25519 للغة APL. كلمات عربية للغة APL تلف حزمة Python الحقيقية `sr25519`.
